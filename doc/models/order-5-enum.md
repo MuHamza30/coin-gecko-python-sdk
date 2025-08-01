@@ -1,0 +1,22 @@
+
+# Order 5 Enum
+
+## Enumeration
+
+`Order5Enum`
+
+## Fields
+
+| Name |
+|  --- |
+| `H24_VOLUME_USD_ASC` |
+| `H24_VOLUME_USD_DESC` |
+| `H24_VOLUME_NATIVE_ASC` |
+| `H24_VOLUME_NATIVE_DESC` |
+| `FLOOR_PRICE_NATIVE_ASC` |
+| `FLOOR_PRICE_NATIVE_DESC` |
+| `MARKET_CAP_NATIVE_ASC` |
+| `MARKET_CAP_NATIVE_DESC` |
+| `MARKET_CAP_USD_ASC` |
+| `MARKET_CAP_USD_DESC` |
+
